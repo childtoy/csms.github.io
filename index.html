@@ -53,6 +53,14 @@
         <div class="columns is-centered">
           <div class="column has-text-centered">
             <h1 class="title is-1 publication-title">Controllable Single Motion Synthesis</h1>
+            <div class="publication-venue" style="margin: 0 0 1.5rem;">
+              <p class="is-size-4 has-text-weight-semibold">
+                Accepted in <a href="https://www.sciencedirect.com/science/article/pii/S0031320326024805" target="_blank" rel="noopener noreferrer">Pattern Recognition</a>
+              </p>
+              <p class="is-size-6" style="margin-top: 0.35rem;">
+                <a href="https://shop.elsevier.com/journals/pattern-recognition/0031-3203" target="_blank" rel="noopener noreferrer"><strong>Impact Factor: 9.1</strong></a>
+              </p>
+            </div>
             <div class="is-size-5 publication-authors">
               <!-- Paper authors -->
               <span class="author-block">
@@ -72,9 +80,9 @@
 
                   <div class="column has-text-centered">
                     <div class="publication-links">
-                         <!-- Arxiv PDF link -->
+                         <!-- Published paper link -->
                       <span class="link-block">
-                        <a href="https://arxiv.org/pdf/<ARXIV PAPER ID>.pdf" target="_blank"
+                        <a href="https://www.sciencedirect.com/science/article/pii/S0031320326024805" target="_blank"
                         class="external-link button is-normal is-rounded is-dark">
                         <span class="icon">
                           <i class="fas fa-file-pdf"></i>
@@ -105,16 +113,6 @@
                   </a>
                 </span>
 
-                <!-- ArXiv abstract Link -->
-                <span class="link-block">
-                  <a href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank"
-                  class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                    <i class="ai ai-arxiv"></i>
-                  </span>
-                  <span>arXiv</span>
-                </a>
-              </span>
             </div>
           </div>
         </div>
@@ -253,11 +251,69 @@ Our contributions include a method for creating diverse, controllable motions fr
 </section>
 
 
+<!-- Robot application -->
+<section class="section" id="application">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Application</h2>
+    <h3 class="subtitle is-4 has-text-centered">From a Single Motion to Robot Greetings</h3>
+    <div class="content has-text-justified">
+      <p>
+        Starting from the text prompt <em>“a man waves his hand”</em>, we generate a human motion with Kimodo,
+        retarget it to a humanoid robot, and apply our motion synthesis framework.
+        This workflow explores how a single source motion can support robot gestures with controllable timing and repetition.
+        Such variations could help make repeated greetings less monotonous in human–robot interaction (HRI),
+        while preserving the meaning of the original gesture.
+      </p>
+      <p class="has-text-centered"><strong>Kimodo text-to-motion &rarr; Robot retargeting &rarr; Our motion synthesis framework</strong></p>
+    </div>
+    <div class="columns is-centered">
+      <div class="column has-text-centered">
+        <h4 class="title is-5">One Greeting</h4>
+        <video controls playsinline autoplay muted loop preload="metadata" width="100%" aria-label="Humanoid robot performing one greeting">
+          <source src="static/videos/01_once.mp4" type="video/mp4">
+          Your browser does not support embedded video. <a href="static/videos/01_once.mp4">Watch one greeting.</a>
+        </video>
+        <p>A single greeting sequence.</p>
+      </div>
+      <div class="column has-text-centered">
+        <h4 class="title is-5">Two Greetings</h4>
+        <video controls playsinline autoplay muted loop preload="metadata" width="100%" aria-label="Humanoid robot performing two greetings with a hand-down reset">
+          <source src="static/videos/02_twice.mp4" type="video/mp4">
+          Your browser does not support embedded video. <a href="static/videos/02_twice.mp4">Watch two greetings.</a>
+        </video>
+        <p>Two greetings with a hand-down reset between them.</p>
+      </div>
+      <div class="column has-text-centered">
+        <h4 class="title is-5">Faster Wave (2&times;)</h4>
+        <video controls playsinline autoplay muted loop preload="metadata" width="100%" aria-label="Humanoid robot greeting with the wave phase at twice the speed">
+          <source src="static/videos/03_faster.mp4" type="video/mp4">
+          Your browser does not support embedded video. <a href="static/videos/03_faster.mp4">Watch the faster wave.</a>
+        </video>
+        <p>The wave phase runs at twice the speed; raising and lowering timing stays unchanged.</p>
+      </div>
+    </div>
+    <p class="is-size-7 has-text-grey has-text-centered">
+      Kinematic previews in simulation. These clips illustrate one CoSMoS output with timing and repetition edits.
+    </p>
+  </div>
+</section>
+<!-- End robot application -->
+
 <!--BibTex citation -->
   <section class="section" id="BibTeX">
     <div class="container is-max-desktop content">
       <h2 class="title">BibTeX</h2>
-      <pre><code>BibTex Code Here</code></pre>
+      <pre><code>@article{byun2027controllable,
+  title = {Controllable single motion synthesis},
+  author = {Byun, Taehyun and Kim, Sunwoo and Chang, Minwook and Choi, Sungjoon},
+  journal = {Pattern Recognition},
+  volume = {186},
+  pages = {115517},
+  year = {2027},
+  issn = {0031-3203},
+  doi = {10.1016/j.patcog.2026.115517},
+  url = {https://www.sciencedirect.com/science/article/pii/S0031320326024805}
+}</code></pre>
     </div>
 </section>
 <!--End BibTex citation -->
