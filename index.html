@@ -7,16 +7,16 @@
   <meta property="og:title" content="Controllable Single Motion Synthesis">
   <meta property="og:description" content="Single source motion. Controllable timing. Published in Pattern Recognition.">
   <meta property="og:url" content="https://childtoy.github.io/csms.github.io/">
-  <meta property="og:image" content="https://childtoy.github.io/csms.github.io/static/images/social-preview-g1-timing-3s.jpg">
+  <meta property="og:image" content="https://childtoy.github.io/csms.github.io/static/images/social-preview-g1-clean-23.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/jpeg">
-  <meta property="og:image:alt" content="Three G1 robot greetings at three seconds, comparing the original, repeated, and faster waving motions.">
+  <meta property="og:image:alt" content="Three G1 robot motion variants at 2.3 seconds: one greeting, slow then fast greetings, and a faster wave.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Controllable Single Motion Synthesis">
   <meta name="twitter:description" content="Single source motion. Controllable timing. Published in Pattern Recognition.">
-  <meta name="twitter:image" content="https://childtoy.github.io/csms.github.io/static/images/social-preview-g1-timing-3s.jpg">
-  <meta name="twitter:image:alt" content="Three G1 robot greetings at three seconds, comparing the original, repeated, and faster waving motions.">
+  <meta name="twitter:image" content="https://childtoy.github.io/csms.github.io/static/images/social-preview-g1-clean-23.jpg">
+  <meta name="twitter:image:alt" content="Three G1 robot motion variants at 2.3 seconds: one greeting, slow then fast greetings, and a faster wave.">
   <meta name="keywords" content="motion synthesis, temporal control, single motion, diffusion, CoSMoS">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -257,31 +257,13 @@ Our contributions include a method for creating diverse, controllable motions fr
       </p>
       <p class="has-text-centered"><strong>Kimodo text-to-motion &rarr; Robot retargeting &rarr; Our motion synthesis framework</strong></p>
     </div>
-    <div class="columns is-centered">
-      <div class="column has-text-centered">
-        <h4 class="title is-5">One Greeting</h4>
-        <video controls playsinline autoplay muted loop preload="metadata" width="100%" aria-label="Humanoid robot performing one greeting">
-          <source src="static/videos/01_once.mp4" type="video/mp4">
-          Your browser does not support embedded video. <a href="static/videos/01_once.mp4">Watch one greeting.</a>
-        </video>
-        <p>A single greeting sequence.</p>
-      </div>
-      <div class="column has-text-centered">
-        <h4 class="title is-5">Two Greetings</h4>
-        <video controls playsinline autoplay muted loop preload="metadata" width="100%" aria-label="Humanoid robot performing two greetings with a hand-down reset">
-          <source src="static/videos/02_twice.mp4" type="video/mp4">
-          Your browser does not support embedded video. <a href="static/videos/02_twice.mp4">Watch two greetings.</a>
-        </video>
-        <p>Two greetings with a hand-down reset between them.</p>
-      </div>
-      <div class="column has-text-centered">
-        <h4 class="title is-5">Faster Wave (2&times;)</h4>
-        <video controls playsinline autoplay muted loop preload="metadata" width="100%" aria-label="Humanoid robot greeting with the wave phase at twice the speed">
-          <source src="static/videos/03_faster.mp4" type="video/mp4">
-          Your browser does not support embedded video. <a href="static/videos/03_faster.mp4">Watch the faster wave.</a>
-        </video>
-        <p>The wave phase runs at twice the speed.</p>
-      </div>
+    <div class="has-text-centered" style="max-width: 800px; margin: 0 auto 1.5rem;">
+      <h4 class="title is-5">Two Greetings: Slow Then Fast</h4>
+      <video controls playsinline autoplay muted loop preload="metadata" width="100%" aria-label="G1 robot performing a slow greeting followed by a fast greeting">
+        <source src="static/videos/twice_slow_fast.mp4" type="video/mp4">
+        Your browser does not support embedded video. <a href="static/videos/twice_slow_fast.mp4">Watch the robot greetings.</a>
+      </video>
+      <p>The first wave runs at 0.6&times; speed, followed by a second wave at 1.5&times; speed.</p>
     </div>
     <p class="is-size-7 has-text-grey has-text-centered">
       Kinematic previews in simulation.
